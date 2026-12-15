@@ -1,0 +1,34 @@
+Dados baixados em 14/12/2026 para o TCC (esgotamento sanitario em Niteroi, IBGE 3303302)
+
+setores_censitarios_2022_niteroi.gpkg (camada setores_2022) - 1.274 setores, EPSG:4674 (SIRGAS 2000, CRS original)
+  Fonte: IBGE Geoservicos WFS, camada CGMAT:qg_2022_600_setcensitario__v02 (malha definitiva Censo 2022), filtro cd_mun='3303302'
+  https://geoservicos.ibge.gov.br/geoserver/wfs
+bairros_ibge_2022_niteroi_por_setor.gpkg + tabela_setor_bairro_ibge_2022_niteroi.csv - setor -> bairro IBGE 2022 (52 bairros), EPSG:4674
+  Fonte: mesmo WFS, camada CGMAT:qg_2022_650_bairro, filtro cd_mun='3303302'
+sidra_6805_esgotamento_niteroi_2022_municipio.csv - Censo 2022, tabela SIDRA 6805 (so nivel municipio)
+  https://apisidra.ibge.gov.br/values/t/6805/n6/3303302/v/381,1000381/p/all/c11558/all
+snis_serie_historica_niteroi_2000_2022_completa.csv - SNIS Serie Historica, Informacoes e indicadores agregados, prestador Aguas de Niteroi (33033011), 78 campos
+  http://app4.cidades.gov.br/serieHistorica/ (bruto em brutos/snis_serie_historica_agregado_niteroi_raw.json)
+snis_niteroi_indicadores_esgoto_2010_2022.csv + snis_dicionario_indicadores_selecionados.csv - recorte 2010-2022
+sinisa_2023_niteroi_esgoto_base_municipal_long.csv - SINISA 2024 (ano ref. 2023), base municipal V2, todas as colunas da linha de Niteroi
+  https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/SINISA_ESGOTO_Planilhas_2023_v2.zip
+serie_esgoto_niteroi_2010_2023_snis_sinisa.csv - serie juntada. ATENCAO: 2023 vem do SINISA (metodologia nova; indicadores
+  equivalentes, nao identicos: atendimento da populacao total/urbana com rede coletora; esgoto tratado ref. agua consumida; extensao da rede publica).
+  SNIS 2022: IN024 e ES026 vazios na fonte.
+
+NAO OBTIDO: Censo 2022 Agregados por Setores Censitarios (caracteristicas dos domicilios/esgotamento) e dicionario.
+  ftp.ibge.gov.br e geoftp.ibge.gov.br nao respondem (timeout de TCP nas portas 80/443/21) a partir desta conexao, em varias tentativas
+  entre 16:05 e 16:20. O SIDRA so tem o esgotamento do Censo 2022 ate o nivel municipio.
+
+--- Atualizacao 14/12/2026 (caminho alternativo: censobr/Ipea) ---
+censo2022_setor_domicilio_esgoto_niteroi.csv - Censo 2022, Agregados por Setores, tema Domicilio, 1.195 setores de Niteroi
+  (filtro code_tract iniciando em 3303302). Colunas: identificacao (setor, situacao, distrito, subdistrito, bairro, favela),
+  domicilio01_V00001 (total de DPPO) e as 120 variaveis de destinacao do esgoto (V00309-V00316 = totais por tipo;
+  demais = cruzamentos por especie do domicilio, cor/raca e sexo do responsavel).
+  Fonte: https://github.com/ipea/censobr/releases/download/v0.5.0/2022_tracts_Domicilio_v0.5.0.parquet
+  (pacote R censobr, Ipea; dados originais do IBGE, Agregados por Setores Censitarios 2022)
+censo2022_dicionario_variaveis_esgoto.csv - dicionario das variaveis acima (nome censobr, codigo IBGE, descricao oficial)
+  Fonte: https://github.com/ipea/censobr/releases/download/censo_docs/2022_dictionary_tracts.xlsx (aba Domicilios)
+censo2022_conferencia_setores_vs_sidra6805.csv - soma dos setores x SIDRA 6805.
+  Celulas vazias (NA) = valores suprimidos pelo IBGE por sigilo em setores pequenos (marcados "X" na origem); nao sao zero.
+  79 setores da malha (1.274) nao aparecem no arquivo do censobr (1.195); motivo nao verificado (provavelmente setores sem DPPO).

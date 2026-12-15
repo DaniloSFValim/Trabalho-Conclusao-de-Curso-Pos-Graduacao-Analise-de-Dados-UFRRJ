@@ -1,0 +1,10 @@
+﻿variavel,categoria,soma_setores,sidra_6805,diferenca,setores_suprimidos_NA
+domicilio01_V00001,Total DPPO,194451,194492,-41,26
+domicilio02_V00309,Rede geral ou pluvial,175645,175680,-35,35
+domicilio02_V00310,Fossa septica/filtro ligada a rede,3864,4201,-337,279
+domicilio02_V00311,Fossa septica/filtro nao ligada,6830,7060,-230,190
+domicilio02_V00312,Fossa rudimentar ou buraco,840,1025,-185,169
+domicilio02_V00313,Vala,2282,2449,-167,150
+domicilio02_V00314,"Rio, lago, corrego ou mar",3489,3613,-124,113
+domicilio02_V00315,Outra forma,295,439,-144,148
+domicilio02_V00316,Sem banheiro nem sanitario,0,25,-25,49

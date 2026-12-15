@@ -1,0 +1,21 @@
+﻿cd_mun,municipio,ano,variavel,tipo_esgotamento,unidade,valor
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,Total,Unidades,194492
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,"Rede geral, rede pluvial ou fossa ligada à rede",Unidades,179881
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,Rede geral ou pluvial,Unidades,175680
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,Fossa séptica ou fossa filtro ligada à rede,Unidades,4201
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,Fossa séptica ou fossa filtro não ligada à rede,Unidades,7060
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,Fossa rudimentar ou buraco,Unidades,1025
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,Vala,Unidades,2449
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,"Rio, lago, córrego ou mar",Unidades,3613
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,Outra forma,Unidades,439
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados,Não tinham banheiro nem sanitário,Unidades,25
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,Total,Percentual,100.00
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,"Rede geral, rede pluvial ou fossa ligada à rede",Percentual,92.49
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,Rede geral ou pluvial,Percentual,90.33
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,Fossa séptica ou fossa filtro ligada à rede,Percentual,2.16
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,Fossa séptica ou fossa filtro não ligada à rede,Percentual,3.63
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,Fossa rudimentar ou buraco,Percentual,0.53
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,Vala,Percentual,1.26
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,"Rio, lago, córrego ou mar",Percentual,1.86
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,Outra forma,Percentual,0.23
+3303302,Niterói (RJ),2022,Domicílios particulares permanentes ocupados - percentual do total geral,Não tinham banheiro nem sanitário,Percentual,0.01

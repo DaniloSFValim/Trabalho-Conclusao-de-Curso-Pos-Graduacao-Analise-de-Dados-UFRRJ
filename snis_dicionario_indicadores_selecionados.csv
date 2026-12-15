@@ -1,0 +1,15 @@
+﻿codigo,descricao
+IN056,Indice de atendimento total de esgoto (%)
+IN024,Indice de atendimento urbano de esgoto (%)
+IN046,Indice de esgoto tratado referido a agua consumida (%)
+IN015,Indice de coleta de esgoto (%)
+IN016,Indice de tratamento de esgoto (%)
+IN047,Atendimento urbano de esgoto ref. municipios atendidos com esgoto (%)
+IN055,Indice de atendimento total de agua (%)
+ES004,Extensao da rede de esgotos (km)
+ES001,Populacao total atendida com esgotamento (hab)
+ES026,Populacao urbana atendida com esgotamento (hab)
+ES002,Ligacoes ativas de esgoto
+ES005,Volume de esgoto coletado (1000 m3/ano)
+ES006,Volume de esgoto tratado (1000 m3/ano)
+G12B,Populacao total residente IBGE (hab)
